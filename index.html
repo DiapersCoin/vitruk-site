@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>VITRUK — guia de bolso e lembrete de pausa para quem vive no carro</title>
-<meta name="description" content="No VITRUK você configura lembretes de pausa, vê alongamentos para fazer com o carro parado e consulta um guia de bolso. App grátis, com uma compra única e opcional. Em português e sem precisar de internet.">
+<meta name="description" content="No VITRUK você configura lembretes de pausa, vê alongamentos para fazer com o carro parado e consulta um guia de bolso. App grátis por inteiro, sem compra. Em português e sem precisar de internet.">
 <link rel="canonical" href="https://vitruk.app/">
 
 <meta property="og:type" content="website">
@@ -265,7 +265,7 @@
         <a class="acao" href="https://apps.apple.com/app/id6838457676">Baixar na App Store</a><!-- BOTÃO DA LOJA: App Store -->
       </div>
       <p class="aviso-lojas">Para iPhone, na App Store. A versão para Android ainda não tem previsão de loja.</p>
-      <p class="resumo">O app é grátis. O guia completo é opcional: R$ 19,90, uma vez só, sem assinatura. <a href="#como-funciona">Veja como funciona</a>.</p>
+      <p class="resumo">O app é grátis por inteiro: sem compra, sem cadastro e sem anúncio. <a href="#como-funciona">Veja como funciona</a>.</p>
     </div>
     <!-- Captura real do app (guia de bolso, situação Na parada), sem a barra
          de status. Não se repete em "Como funciona". -->
@@ -288,25 +288,27 @@
     <p>O VITRUK é um lembrete de pausa e alongamento. Não é aparelho médico e não promete resultado.</p>
   </section>
 
-  <!-- O que é grátis. Lista igual à de docs/compra-gratis-e-pago.md. -->
+  <!-- Fase gratuita (17/12/2026): o app inteiro é grátis, guia completo
+       incluído. Ver docs/comercial/decisao-17-12-fase-gratuita.md. -->
   <section id="gratis" aria-labelledby="t-gratis">
-    <h2 id="t-gratis">Grátis, para sempre</h2>
+    <h2 id="t-gratis">Tudo grátis</h2>
     <p class="lead">Tudo isto vem no app sem pagar nada, sem cadastro e sem anúncio.</p>
     <div class="feats">
       <div class="feat"><h3>Lembrete de pausa</h3><span>Você escolhe o intervalo em Configurações (1 hora, 1 hora e 30 ou 2 horas) e toca em Iniciar jornada. O aviso chega mesmo com o app fechado. Ele não aparece se as notificações do app estiverem desligadas, chega silenciado se um modo Foco (como o Não Perturbe ou o Dirigir) estiver ligado, e chega mais tarde se o app estiver no Resumo Agendado.</span></div>
       <div class="feat"><h3>Cinco alongamentos</h3><span>Pescoço, ombros, lombar, punhos e mãos, pernas. Para fazer com o carro parado e o motor desligado.</span></div>
       <div class="feat"><h3>Registro de dor</h3><span>De 0 a 10, com gráfico dos últimos 14 dias. O VITRUK não envia esse registro a ninguém.</span></div>
       <div class="feat"><h3>Dica do dia</h3><span>Uma dica curta por dia, na tela inicial e na de alongamentos.</span></div>
-      <div class="feat"><h3>Guia de bolso: Na parada</h3><span>A situação Na parada, completa, com 5 cartões: onde parar, banheiro, descer do carro, cinco minutos para você e quanto dura a parada.</span></div>
-      <div class="feat"><h3>Sem internet, sem cadastro</h3><span>Não pede conta nem login. O que já está no app funciona sem internet. Comprar o guia completo e recuperar uma compra pela loja exigem conexão.</span></div>
+      <div class="feat"><h3>Guia de bolso completo</h3><span>As cinco situações, com 20 cartões, todas liberadas: Na parada, Antes de sair, Entre atendimentos, Calor e chuva e Quando o corpo avisa.</span></div>
+      <div class="feat"><h3>Sem internet, sem cadastro</h3><span>Não pede conta nem login, e funciona sem internet.</span></div>
     </div>
-    <p class="nota">Nada do que você registrou fica bloqueado, com ou sem a compra.</p>
+    <p class="nota">Não há compra dentro do app.</p>
     <div class="acoes">
       <a class="acao" href="https://apps.apple.com/app/id6838457676">Baixar na App Store</a><!-- BOTÃO DA LOJA: App Store -->
     </div>
   </section>
 
-  <!-- Demonstração: capturas reais do build com a compra. A tela "Na parada"
+  <!-- Demonstração: capturas reais do app. A do guia é da versão 1.2.0
+       (guia inteiro liberado, sem cadeado). A tela "Na parada"
        está no topo da página e por isso não aparece aqui de novo. -->
   <section id="como-funciona" aria-labelledby="t-como">
     <h2 id="t-como">Como funciona</h2>
@@ -330,22 +332,23 @@
       </figure></li>
       <li><figure>
         <img src="ios-1-guia.jpg" width="600" height="1216" loading="lazy"
-             alt="Guia de bolso: lista de situações, cada uma com uma linha explicando quando usar. Na parada vem primeiro e está aberta; Antes de sair, Entre atendimentos e Calor e chuva aparecem com cadeado, como parte do guia completo">
-        <figcaption><div>Abra o guia de bolso. <span>Na parada é grátis. As outras quatro situações fazem parte do guia completo.</span></div></figcaption>
+             alt="Guia de bolso: lista das cinco situações, cada uma com uma linha explicando quando usar: Na parada, Antes de sair, Entre atendimentos, Calor e chuva e Quando o corpo avisa">
+        <figcaption><div>Abra o guia de bolso. <span>São cinco situações, todas liberadas.</span></div></figcaption>
       </figure></li>
     </ol>
   </section>
 
-  <!-- O que é pago. Contagem de cartões conferida em src/data/guia.ts
-       (4 + 5 + 2 + 4 = 15). Se o guia mudar, refaça estes números. -->
+  <!-- O guia inteiro, liberado. Contagem de cartões conferida em
+       src/data/guia.ts (5 + 4 + 5 + 2 + 4 = 20). Se o guia mudar, refaça
+       estes números. -->
   <section id="guia-completo" aria-labelledby="t-situacoes">
-    <h2 id="t-situacoes">Guia de bolso completo: compra única</h2>
+    <h2 id="t-situacoes">Guia de bolso completo, liberado</h2>
     <p class="lead">
-      Uma compra única e opcional, feita dentro do app, libera as outras quatro
-      situações do guia de bolso, com 15 cartões. Consulte estacionado em local
-      seguro.
+      As cinco situações do guia de bolso, com 20 cartões, estão liberadas
+      para todos, sem compra. Consulte estacionado em local seguro.
     </p>
     <ul class="sits">
+      <li><h3>Na parada · 5 cartões</h3><span>Na hora da pausa: onde parar, banheiro, o que fazer e quanto tempo.</span></li>
       <li><h3>Antes de sair · 4 cartões</h3><span>Em casa, antes de pegar o carro: o que levar e se você dormiu.</span></li>
       <li><h3>Entre atendimentos · 5 cartões</h3><span>Depois do desembarque ou durante uma espera, com o carro estacionado em local seguro.</span></li>
       <li><h3>Calor e chuva · 2 cartões</h3><span>Em dia quente ou de chuva: o que vestir e o que deixar no carro.</span></li>
@@ -354,7 +357,7 @@
 
     <!-- Cartão copiado sem mudança de src/data/guia.ts (id: sono-no-dia). -->
     <article class="cartao" aria-labelledby="t-cartao">
-      <p class="rotulo">Exemplo do guia completo · Quando o corpo avisa</p>
+      <p class="rotulo">Exemplo do guia · Quando o corpo avisa</p>
       <h3 id="t-cartao">Sono no meio do dia: pare</h3>
       <ol>
         <li>Pare em lugar seguro assim que o sono pesar.</li>
@@ -366,39 +369,36 @@
     </article>
   </section>
 
-  <!-- Preço e condições. R$ 19,90 é o preço configurado para o Brasil; se
-       mudar na loja, mude aqui e na linha do topo. -->
+  <!-- Preço e condições. Fase gratuita desde 17/12/2026: não há preço.
+       Se a compra voltar, esta seção e a linha do topo voltam a ter valor. -->
   <section id="preco" aria-labelledby="t-preco">
     <h2 id="t-preco">Preço e condições</h2>
     <div class="preco">
-      <p><strong>Guia de bolso completo · preço no Brasil</strong></p>
-      <p class="valor">R$ 19,90</p>
-      <p>Paga uma vez: sem assinatura, renovação nem cobrança mensal. Em outros países, a loja mostra o preço local. O preço final sempre aparece na loja antes de você confirmar.</p>
+      <p><strong>VITRUK · app inteiro, com o guia de bolso completo</strong></p>
+      <p class="valor">Grátis</p>
+      <p>Sem compra dentro do app, sem assinatura e sem anúncio.</p>
     </div>
     <ul class="conds">
-      <li><strong>A compra é opcional</strong> e feita só dentro do app, pela App Store, com as formas de pagamento que ela oferece. Este site não cobra nada e não pede dados de pagamento.</li>
-      <li>Comprar e restaurar precisam de internet. Depois de liberado, o guia funciona sem internet.</li>
-      <li><strong>Reembolso</strong> é pedido à loja onde você comprou. Os links estão na <a href="suporte/#reembolso">página de suporte</a>.</li>
+      <li><strong>Quem instalar o VITRUK nesta fase</strong> continua com o guia de bolso completo liberado, mesmo se um dia ele voltar a ser pago.</li>
+      <li>O app e este site não cobram nada e não pedem dados de pagamento.</li>
+      <li>O guia funciona sem internet.</li>
     </ul>
   </section>
 
-  <!-- Como baixar e comprar. Os links das lojas são marcadores, trocados
+  <!-- Como baixar. Os links das lojas são marcadores, trocados
        no dia do lançamento (passo a passo no comentário do topo do arquivo). -->
   <section id="como-baixar" aria-labelledby="t-baixar">
-    <h2 id="t-baixar">Como baixar e comprar</h2>
+    <h2 id="t-baixar">Como baixar</h2>
     <ol class="passos">
       <li><strong>Instale o VITRUK</strong> pela App Store, no iPhone: toque em "Baixar na App Store" e depois em "Obter". Instalar é grátis e o app não pede cadastro. A versão para Android ainda não tem previsão de loja.</li>
-      <li><strong>Use o que é grátis.</strong> O lembrete de pausa, os alongamentos, o registro de dor, a dica do dia e a situação Na parada do guia já vêm liberados.</li>
-      <li><strong>Se quiser o guia completo,</strong> abra Configurações no app, vá até Guia de bolso completo, toque em Comprar e confirme na tela da loja. O preço aparece ali antes de você confirmar.</li>
+      <li><strong>Abra e use.</strong> Tudo já vem liberado: o lembrete de pausa, os alongamentos, o registro de dor, a dica do dia e o guia de bolso completo.</li>
     </ol>
     <div class="acoes">
       <a class="acao" href="https://apps.apple.com/app/id6838457676">Baixar na App Store</a><!-- BOTÃO DA LOJA: App Store -->
     </div>
     <p class="nota">
-      Comprar precisa de internet. Depois de liberado, o guia funciona sem
-      internet. A compra é processada pela Apple, com a conta
-      Apple que você já usa no iPhone. O VITRUK não cria conta e não recebe seus dados de
-      pagamento.
+      O VITRUK não cria conta e não pede dados de pagamento. Depois de
+      instalado, funciona sem internet.
     </p>
   </section>
 
@@ -408,18 +408,19 @@
   <section id="perguntas" aria-labelledby="t-faq">
     <h2 id="t-faq">Perguntas frequentes</h2>
     <ul class="sits">
-      <li><h3>Vocês veem meus registros?</h3><span>Não. Os registros ficam armazenados no seu celular. O VITRUK não os envia para nossos servidores e nós não temos acesso a eles. O app não tem cadastro. Se o backup do próprio celular estiver ligado, quem cuida dele é o sistema do aparelho, não o app. A compra, se você fizer, é processada pela Apple: o VITRUK não recebe seus dados de pagamento. Detalhes na <a href="privacidade/">política de privacidade</a>.</span></li>
+      <li><h3>Vocês veem meus registros?</h3><span>Não. Os registros ficam armazenados no seu celular. O VITRUK não os envia para nossos servidores e nós não temos acesso a eles. O app não tem cadastro. Se o backup do próprio celular estiver ligado, quem cuida dele é o sistema do aparelho, não o app. Detalhes na <a href="privacidade/">política de privacidade</a>.</span></li>
+      <li><h3>É grátis mesmo?</h3><span>É. O app inteiro é grátis: sem compra dentro do app, sem assinatura e sem anúncio. Quem instalar nesta fase continua com o guia de bolso completo liberado, mesmo se um dia ele voltar a ser pago.</span></li>
       <li><h3>O aviso pode atrasar?</h3><span>Pode. O aviso é agendado pelo sistema do celular. Ele não aparece se as notificações do app estiverem desligadas, chega silenciado se um modo Foco (como o Não Perturbe ou o Dirigir) estiver ligado, e chega mais tarde se o app estiver no Resumo Agendado. A <a href="suporte/#aviso">página de suporte</a> mostra o que conferir.</span></li>
       <li><h3>Serve para moto ou caminhão?</h3><span>Em parte. O lembrete de pausa e o registro de dor funcionam para qualquer pessoa que dirige. Já os alongamentos e o guia foram escritos para quem dirige carro por aplicativo: falam de cliente, de corrida e do banco do carro. Para moto e caminhão, parte desse conteúdo não se aplica.</span></li>
-      <li><h3>E se eu trocar de celular?</h3><span>A compra volta: entre no iPhone novo com a mesma conta Apple. O guia volta sozinho ao abrir o app; se não voltar, toque em Configurações &gt; Restaurar compra. Já os registros de dor, os pontos e os ajustes ficam só no celular. O VITRUK não tem conta nem nuvem, então eles não passam para o celular novo.</span></li>
+      <li><h3>E se eu trocar de celular?</h3><span>Instale o VITRUK de novo no celular novo: o guia de bolso completo vem liberado. Já os registros de dor, os pontos e os ajustes ficam só no celular. O VITRUK não tem conta nem nuvem, então eles não passam para o celular novo.</span></li>
     </ul>
   </section>
 
   <section id="suporte" aria-labelledby="t-suporte">
     <h2 id="t-suporte">Suporte</h2>
     <p>
-      Compra que não liberou, restauração, reembolso e aviso que não
-      chega: veja a <a href="suporte/">página de suporte</a> ou
+      Aviso que não chega, guia que ainda aparece com cadeado e outras
+      dúvidas: veja a <a href="suporte/">página de suporte</a> ou
       escreva para
       <a href="mailto:vitrukapp@gmail.com?subject=Suporte%20VITRUK">vitrukapp@gmail.com</a>.
       Achou um problema ou tem uma sugestão?
